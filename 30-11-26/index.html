@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>JavaScript Learning</title>
+</head>
+
+<body>
+
+    <h2>FUNCTIONS</h2>
+    <p id="demo"></p>
+    <p id="demo1"></p>
+    <p id="demo2"></p>
+    <p id="demo3"></p>
+
+    <h2>JAVASCRIPT TIMERS</h2>
+    <p id="demo4"></p>
+    <p id="demo5"></p>
+
+    <button onclick="startTimeout()">Start Timeout</button>
+    <button onclick="stopTimeout()">Stop Timeout</button>
+    <button onclick="startCounter()">Start Counter</button>
+    <button onclick="stopCounter()">Stop Counter</button>
+    <button onclick="clearAll()">Clear All</button>
+
+    <h2>JAVASCRIPT OBJECTS</h2>
+    <p id="object1"></p>
+    <p id="object2"></p>
+    <p id="object3"></p>
+    <p id="object4"></p>
+    <p id="object5"></p>
+    <p id="object6"></p>
+
+    <h2>JAVASCRIPT SCOPE</h2>
+    <p id="scope1"></p>
+    <p id="scope2"></p>
+    <p id="scope3"></p>
+
+    <h2>JAVASCRIPT DATES</h2>
+    <p id="date1"></p>
+    <p id="date2"></p>
+    <p id="date3"></p>
+    <p id="date4"></p>
+    <p id="date5"></p>
+
+    <h2>JAVASCRIPT ARRAYS</h2>
+
+    <h3>1. Array Literal</h3>
+    <p id="array1"></p>
+
+    <h3>2. Creating an Empty Array</h3>
+    <p id="array2"></p>
+
+    <h3>3. Using new Array()</h3>
+    <p id="array3"></p>
+
+    <h3>4. toString()</h3>
+    <p id="array4"></p>
+
+    <h3>5. JSON.stringify()</h3>
+    <p id="array5"></p>
+
+    <h3>6. Changing Array Elements</h3>
+    <p id="array6"></p>
+
+    <h3>7. Arrays with Objects</h3>
+    <p id="array7"></p>
+
+    <h3>8. Array Length</h3>
+    <p id="array8"></p>
+
+    <h3>9. Accessing First Element</h3>
+    <p id="array9"></p>
+
+    <h3>10. Accessing Last Element</h3>
+    <p id="array10"></p>
+
+    <h3>11. Looping Through Arrays with for</h3>
+    <p id="array11"></p>
+
+    <h3>12. forEach()</h3>
+    <p id="array12"></p>
+
+    <h3>13. Adding Elements with push()</h3>
+    <p id="array13"></p>
+
+    <h3>14. Adding Elements Using length</h3>
+    <p id="array14"></p>
+
+    <h3>15. Array Holes</h3>
+    <p id="array15"></p>
+
+    <h3>16. Associative Arrays</h3>
+    <p id="array16"></p>
+
+    <h3>17. Named Properties in Arrays</h3>
+    <p id="array17"></p>
+    <p id="array18"></p>
+
+    <h3>18. Creating Arrays with new Array()</h3>
+    <p id="array19"></p>
+
+    <h3>19. typeof Array</h3>
+    <p id="array20"></p>
+
+    <h3>20. Array.isArray()</h3>
+    <p id="array21"></p>
+
+    <h3>21. instanceof Array</h3>
+    <p id="array22"></p>
+
+    <h3>22. Nested Arrays</h3>
+    <p id="array23"></p>
+    <p id="array24"></p>
+
+    <h3>23. Arrays Containing Objects</h3>
+    <p id="array25"></p>
+
+    <h3>24. Objects Containing Arrays</h3>
+    <p id="array26"></p>
+
+    <h3>25. Nested for...of Loops</h3>
+    <p id="array27"></p>
+
+    <h3>26. Sorting Numbers</h3>
+    <p id="array28"></p>
+
+    <h3>27. Mixed Data Types in Arrays</h3>
+    <p id="array29"></p>
+
+    <h3>28. Array Element Access</h3>
+    <p id="array30"></p>
+
+    <h3>29. Array Element Modification</h3>
+    <p id="array31"></p>
+
+
+    <script>
+        // FUNCTIONS
+
+        function sayHello() {
+            return "Hello World";
+        }
+        document.getElementById("demo").innerHTML = sayHello();
+
+        function multiply(a, b) {
+            return a * b;
+        }
+        document.getElementById("demo1").innerHTML = multiply(4, 5);
+
+        const add = (a, b) => a + b;
+        document.getElementById("demo2").innerHTML = add(10, 20);
+
+        function greet(name) {
+            return "Hello " + name;
+        }
+        document.getElementById("demo3").innerHTML = greet("Karthik");
+
+
+        // JAVASCRIPT TIMERS
+
+        let timeout;
+        let interval;
+        let count = 0;
+
+        function startTimeout() {
+            clearTimeout(timeout);
+
+            timeout = setTimeout(function() {
+                document.getElementById("demo4").innerHTML =
+                    "Hello after 3 seconds";
+            }, 3000);
+        }
+
+        function stopTimeout() {
+            clearTimeout(timeout);
+        }
+
+        function startCounter() {
+            if (!interval) {
+                interval = setInterval(function() {
+                    count++;
+                    document.getElementById("demo5").innerHTML = count;
+                }, 1000);
+            }
+        }
+
+        function stopCounter() {
+            clearInterval(interval);
+            interval = null;
+        }
+
+        function clearAll() {
+            clearTimeout(timeout);
+            clearInterval(interval);
+
+            timeout = null;
+            interval = null;
+            count = 0;
+
+            document.getElementById("demo4").innerHTML = "";
+            document.getElementById("demo5").innerHTML = "";
+        }
+
+
+        // JAVASCRIPT OBJECTS
+
+        let person = {
+            name: "Karthik",
+            age: 22,
+            city: "Chennai"
+        };
+
+        document.getElementById("object1").innerHTML = person.name;
+        document.getElementById("object2").innerHTML = person["age"];
+
+        person.country = "India";
+        person.age = 23;
+        delete person.city;
+
+        document.getElementById("object3").innerHTML =
+            JSON.stringify(person);
+
+        let student = {
+            name: "Karthik",
+            sayHello: function() {
+                return "Hello " + this.name;
+            }
+        };
+
+        document.getElementById("object4").innerHTML =
+            student.sayHello();
+
+        let employee = {
+            name: "John",
+            address: {
+                city: "Chennai"
+            }
+        };
+
+        document.getElementById("object5").innerHTML =
+            employee.address.city;
+
+        function Car(brand, model) {
+            this.brand = brand;
+            this.model = model;
+        }
+
+        let myCar = new Car("BMW", "M4");
+
+        document.getElementById("object6").innerHTML =
+            myCar.brand + " " + myCar.model;
+
+
+        // JAVASCRIPT SCOPE
+
+        let username = "Karthik";
+
+        document.getElementById("scope1").innerHTML = username;
+
+        function showAge() {
+            let age = 22;
+            return age;
+        }
+
+        document.getElementById("scope2").innerHTML = showAge();
+
+        {
+            let x = 10;
+            var y = 20;
+        }
+
+        document.getElementById("scope3").innerHTML = y;
+
+
+        // JAVASCRIPT DATES
+
+        let today = new Date();
+
+        document.getElementById("date1").innerHTML = today;
+
+        document.getElementById("date2").innerHTML =
+            today.getFullYear() + " / " +
+            (today.getMonth() + 1) + " / " +
+            today.getDate();
+
+        document.getElementById("date3").innerHTML =
+            today.getDay();
+
+        let futureDate = new Date();
+        futureDate.setFullYear(2027);
+
+        document.getElementById("date4").innerHTML = futureDate;
+
+        document.getElementById("date5").innerHTML = Date.now();
+
+
+        // JAVASCRIPT ARRAYS
+
+
+        const people = [{
+            firstName: "John",
+            lastName: "Doe",
+            age: 25,
+            city: "ChennaOi"
+        }, {
+            firstName: "Alex",
+            lastName: "Smith",
+            age: 30,
+            city: "London"
+        }, {
+            firstName: "Sam",
+            lastName: "David",
+            age: 22,
+            city: "Mumbai"
+        }];
+
+
+        // 1. Array Literal
+
+        const people1 = [{
+            firstName: "John",
+            lastName: "Doe",
+            age: 25,
+            city: "Chennai"
+        }, {
+            firstName: "Alex",
+            lastName: "Smith",
+            age: 30,
+            city: "London"
+        }];
+
+        document.getElementById("array1").innerHTML =
+            people1[0].firstName;
+
+
+        // 2. Creating an Empty Array
+
+        const people2 = [];
+
+        people2[0] = people[0];
+        people2[1] = people[1];
+        people2[2] = people[2];
+
+        document.getElementById("array2").innerHTML =
+            people2[0].firstName;
+
+
+        // 3. Using new Array()
+
+        const people3 = new Array(people[0], people[1]);
+
+        document.getElementById("array3").innerHTML =
+            people3[0].firstName;
+
+
+        // 4. toString()
+
+        const names = people.map(person => person.firstName);
+
+        document.getElementById("array4").innerHTML =
+            names.toString();
+
+
+        // 5. JSON.stringify()
+
+        document.getElementById("array5").innerHTML =
+            JSON.stringify(people);
+
+
+        // 6. Changing Array Elements
+
+        const people6 = [...people];
+
+        people6[0] = {
+            firstName: "Karthik",
+            lastName: "H",
+            age: 22,
+            city: "Chennai"
+        };
+
+        document.getElementById("array6").innerHTML =
+            people6[0].firstName;
+
+
+        // 7. Arrays with Objects
+
+        document.getElementById("array7").innerHTML =
+            people[0].firstName + " " + people[0].lastName;
+
+
+        // 8. Array Length
+
+        document.getElementById("array8").innerHTML =
+            people.length;
+
+
+        // 9. Accessing First Element
+
+        document.getElementById("array9").innerHTML =
+            people[0].firstName;
+
+
+        // 10. Accessing Last Element
+
+        document.getElementById("array10").innerHTML =
+            people[people.length - 1].firstName;
+
+
+        // 11. Looping Through Arrays with for
+
+        let forResult = "";
+
+        for (let i = 0; i < people.length; i++) {
+            forResult += people[i].firstName + " ";
+        }
+
+        document.getElementById("array11").innerHTML = forResult;
+
+
+        // 12. forEach()
+
+        let eachResult = "";
+
+        people.forEach(function(person) {
+            eachResult = eachResult + person.firstName + " ";
+        });
+
+        document.getElementById("array12").innerHTML = eachResult;
+
+
+        // 13. Adding Elements with push()
+
+        const people13 = [...people];
+
+        people13.push({
+            firstName: "David",
+            lastName: "Lee",
+            age: 28,
+            city: "Delhi"
+        });
+
+        document.getElementById("array13").innerHTML =
+            people13.length;
+
+
+        // 14. Adding Elements Using length
+
+        const people14 = [...people];
+
+        people14[people14.length] = {
+            firstName: "Mike",
+            lastName: "Roy",
+            age: 27,
+            city: "Pune"
+        };
+
+        document.getElementById("array14").innerHTML =
+            people14.length;
+
+
+        // 15. Array Holes
+
+        const people15 = [];
+
+        people15[0] = people[0];
+        people15[3] = people[1];
+
+        document.getElementById("array15").innerHTML =
+            "Length: " + people15.length;
+
+
+        // 16. Associative Arrays / Numeric Indexes
+
+        const people16 = [];
+
+        people16[0] = people[0];
+        people16[1] = people[1];
+
+        document.getElementById("array16").innerHTML =
+            people16[0].firstName;
+
+
+        // 17. Named Properties in Arrays
+
+        const people17 = [];
+
+        people17["firstPerson"] = people[0];
+
+        document.getElementById("array17").innerHTML =
+            people17["firstPerson"].firstName;
+
+        document.getElementById("array18").innerHTML =
+            "Array length: " + people17.length;
+
+
+        // 18. Creating Arrays with new Array() and Length
+
+        const people18 = new Array(3);
+
+        people18[0] = people[0];
+        people18[1] = people[1];
+        people18[2] = people[2];
+
+        document.getElementById("array19").innerHTML =
+            people18.length;
+
+
+        // 19. typeof Array
+
+        document.getElementById("array20").innerHTML =
+            typeof people;
+
+
+        // 20. Array.isArray()
+
+        document.getElementById("array21").innerHTML =
+            Array.isArray(people);
+
+
+        // 21. instanceof Array
+
+        document.getElementById("array22").innerHTML =
+            people instanceof Array;
+
+
+        // 22. Nested Arrays
+
+        const people22 = [
+            [people[0], people[1]],
+            [people[2]]
+        ];
+
+        document.getElementById("array23").innerHTML =
+            people22[0][0].firstName;
+
+        document.getElementById("array24").innerHTML =
+            people22[0][1].firstName;
+
+
+        // 23. Arrays Containing Objects
+
+        document.getElementById("array25").innerHTML =
+            people[1].firstName + " " + people[1].city;
+
+
+        // 24. Objects Containing Arrays
+
+        const company = {
+            name: "OpenAI",
+            employees: people
+        };
+
+        document.getElementById("array26").innerHTML =
+            company.employees[0].firstName;
+
+
+        // 25. Nested for...of Loops
+
+        let nestedResult = "";
+
+        for (const group of people22) {
+            for (const person of group) {
+                nestedResult += person.firstName + " ";
+            }
+        }
+
+        document.getElementById("array27").innerHTML =
+            nestedResult;
+
+
+        // 26. Sorting Numbers
+
+        const ages = people.map(person => person.age);
+
+        ages.sort(function(a, b) {
+            return a - b;
+        });
+
+        document.getElementById("array28").innerHTML =
+            ages;
+
+
+        // 27. Mixed Data Types in Arrays
+
+        const mixedPeople = [
+            people[0],
+            100,
+            true,
+            "JavaScript"
+        ];
+
+        document.getElementById("array29").innerHTML =
+            mixedPeople[0].firstName + " | " +
+            mixedPeople[1] + " | " +
+            mixedPeople[2] + " | " +
+            mixedPeople[3];
+
+
+        // 28. Array Element Access
+
+        document.getElementById("array30").innerHTML =
+            people[0]["lastName"];
+
+
+        // 29. Array Element Modification
+
+        const people29 = people.map(person => ({...person
+        }));
+
+        people29[0].city = "Bangalore";
+
+        document.getElementById("array31").innerHTML =
+            people29[0].city;
+    </script>
+
+</body>
+
+</html>

@@ -90,3 +90,108 @@ float, in-block, align, opacity, nav, dropdown, img gallery, forms,counter, unit
 19-11-26
 
 Rounded Corners
+Border(see all types)
+Background(use color)
+Colors
+Gradient(3 types)
+Shadow( 2px 2px)
+Text Effect(
+custom fonts use link
+2D transforms *
+3D transforms *
+Transitions (check all code)
+Animations
+Tooltips
+Image Styling
+Image modal
+Image Filter
+Image shape
+
+Corrections:
+Border(see all types)
+Background(use color)
+Gradient(3 types)
+Shadow( 2px 2px)
+custom fonts use link 
+2D transforms *
+3D transforms *
+Transitions (check all code)
+
+--------------------------------------------------------------
+JS DAY-2
+Ternary Operator
+Switch + Default Statement
+strict comparison
+Boolean
+Logical
+&&
+||
+!
+FOR LOOP
+FOR Loop
+WHILE LOOP
+DO WHILE LOOP
+Label Break
+List Break
+Continue
+Function
+
+****STRING****
+15. concat using $
+16. length
+17. charAt
+18.letter using at 
+19.letter using []
+20.concat
+21.upper
+22.lower
+23.trim
+24.start trim
+25. replace
+26 replace all
+27. slice (start, end)
+28.slice(start)
+29.substring
+30. includesWith
+31. startWith
+32. endsWith
+
+30-11-26
+1. Functions
+
+2. Timers
+
+3. Objects
+
+4. Scope
+
+1. Global Scope
+2. Function Scope
+3. Block Scope
+
+5. JavaScript Dates
+1. Creating Date Objects
+2. getFullYear()
+3. getMonth()
+4. getDate()
+5. getDay()
+6. setFullYear()
+7. Date.now()
+
+6. JavaScript Arrays
+
+1. Creating Arrays
+2. Accessing Array Elements
+3. Modifying Array Elements
+4. Array Length (length)
+5. Converting Arrays (toString(), JSON.stringify())
+6. Adding Elements (push())
+7. Array Holes
+8. Array Indexes and Named Properties
+9. Looping Through Arrays (for, forEach(), for...of)
+10. Checking Arrays (typeof, Array.isArray(), instanceof)
+11. Nested Arrays
+12. Arrays with Objects
+13. Objects with Arrays
+14. Sorting Arrays (sort())
+15. Mixed Data Types in Arrays
