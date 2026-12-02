@@ -139,10 +139,8 @@ document.getElementById("date3").innerHTML = today.getMonth() + 1;
 
 document.getElementById("date4").innerHTML = today.getDate();
 
-document.getElementById("date5").innerHTML =
-    today.getDate() + " / " +
-    (today.getMonth() + 1) + " / " +
-    today.getFullYear();
+document.getElementById("date5").innerHTML = today.toLocaleDateString("en-IN"); // Indian date format
+//indian method 
 
 
 // 1. Creating an array
@@ -290,6 +288,8 @@ const numbers23 = [40, 100, 1, 5, 25, 10];
 numbers23.sort(function(a, b) {
     return a - b;
 });
+// sort()
+//importantt sortinggg
 
 document.getElementById("array23").innerHTML = numbers23;
 
@@ -324,6 +324,7 @@ const doubled = numbers27.map(function(number) {
 });
 
 document.getElementById("array27").innerHTML = doubled;
+//check again map and foreach 
 
 
 // 28. Array filter()

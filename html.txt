@@ -195,3 +195,56 @@ Function
 13. Objects with Arrays
 14. Sorting Arrays (sort())
 15. Mixed Data Types in Arrays
+
+01-12-26
+JAVASCRIPT SETS
+
+1. Create a Set
+2. Add Values
+3. Set Size
+4. Check Value - has()
+5. Delete Value - delete()
+6. forEach()
+7. values()
+8. keys()
+9. entries()
+10. Set Logic Methods
+11. WeakSet - Create and Add Objects
+12. WeakSet - Delete Objects
+
+JAVASCRIPT MAPS
+
+13. Create an Empty Map
+14. Create Map Using Array
+15. Map set() - Add Values
+16. Map set() - Change Values
+17. Map get() - Get Values
+18. Map size
+19. Map delete()
+20. Map clear()
+21. Map has()
+22. Map forEach()
+23. Map entries()
+24. Map keys()
+25. Map values()
+26. Sum All Values
+
+JAVASCRIPT MATH
+1.Round()
+2.ceil()
+3.floor()
+4.trunc()
+5.powsqrt()
+6.abs()
+7.min()
+8.max()
+9.pi()
+10.sign()
+11.cbrt()
+12.log()
+13.random()  
+
+ID: .\Ibots
+Pass: Ibot@2026
+IP Address: 192.168.10.63
+

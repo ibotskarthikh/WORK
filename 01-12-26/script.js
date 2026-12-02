@@ -154,7 +154,7 @@ document.getElementById("demo27").innerHTML =
 let mapText = "";
 
 fruits.forEach(function(value, key) {
-    mapText += key + " = " + value + " | ";
+    mapText = mapText + key + " = " + value + " | ";
 });
 
 document.getElementById("demo28").innerHTML = "forEach: " + mapText;
@@ -163,7 +163,7 @@ document.getElementById("demo28").innerHTML = "forEach: " + mapText;
 let entries = "";
 
 for (const x of fruits.entries()) {
-    entries += x[0] + " = " + x[1] + " | ";
+    entries = entries + x[0] + " = " + x[1] + " | ";
 }
 
 document.getElementById("demo29").innerHTML = "Entries: " + entries;
@@ -193,4 +193,15 @@ for (const x of fruits.values()) {
     total += x;
 }
 
-document.getElementById("demo32").innerHTML = "Total: " + total;
+// document.getElementById("demo32").innerHTML = "Totaal: " + total;
+
+const number = [1, 2, 3, 4, 5];
+const mulpti = number.map((num) => num * 2);
+document.getElementById("demo33").innerHTML = "Map: " + mulpti;
+
+// go through this for each vs map
+
+
+// map return array foreach wont return
+
+// document.getElementById("date5").innerHTML = today.toLocaleDateString("en-IN");
