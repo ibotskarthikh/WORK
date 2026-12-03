@@ -244,6 +244,40 @@ JAVASCRIPT MATH
 12.log()
 13.random()  
 
+02-12-26
+1. --REGEXP--
+2. FLAGS
+3. CHARACTER CLASSES
+4. METACHARACTERS
+5. ASSERTIONS
+6. GROUPS
+7. QUANTIFIERS
+8. PATTERNS
+9. REGEXP OBJECT
+10. REGEXP METHODS
+11. --DATA TYPES--
+--EVENTS--
+-- JS Error,Debugging nd Style--
+12. MOUSE EVENTS
+13. KEYBOARD EVENTS
+14. LOAD EVENT
+15. EVENT LISTENER AND EVENT OBJECT
+16. EVENT BUBBLING AND CAPTURING
+17. PREVENTDEFAULT()
+
+Corrections:
+
+premitive
+check html dom
+check 15 16
+map support duplicate value?
+map,object main differ (3)
+check this again and nested array default 
+spread operator
+scope
+Object
+
+
 ID: .\Ibots
 Pass: Ibot@2026
 IP Address: 192.168.10.63

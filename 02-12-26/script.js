@@ -1,16 +1,13 @@
 // 1. REGEXP
 let regex = /Hello/; //Text
 
-document.getElementById("demo1").innerHTML =
-    regex.test("Hello World"); // Match
-
+document.getElementById("demo1").innerHTML = regex.test("Hello World"); // Match
 
 // 2. FLAGS
 document.getElementById("demo2").innerHTML =
     /hello/gi.test("HELLO") + // Global, Ignore-case
     "<br>" +
     /hello/m.test("hello"); // Multiline
-
 
 // 3. CHARACTER CLASSES
 document.getElementById("demo3").innerHTML =
@@ -21,7 +18,6 @@ document.getElementById("demo3").innerHTML =
     /[0-9]/.test("12k3") + // Digits
     "<br>" +
     /[^0-9]/.test("Hello"); // Non-digits
-
 
 // 4. METACHARACTERS
 document.getElementById("demo4").innerHTML =
@@ -41,7 +37,6 @@ document.getElementById("demo4").innerHTML =
     "<br>" +
     /\Bcat/.test("scat"); // Non-boundary
 
-
 // 5. ASSERTIONS
 document.getElementById("demo5").innerHTML =
     /^Hello/.test("Hello World") + // Start
@@ -56,10 +51,9 @@ document.getElementById("demo5").innerHTML =
     "<br>" +
     /(?<!Hi )World/.test("Hello World"); // Negative-lookbehind
 
-
 // 6. GROUPS
 document.getElementById("demo6").innerHTML =
-    /(?:Hello) World/.test("Hello World") + // Non-capturing
+    /(?:Hello) World/.test("Hello World") + // Non-capturing //gothroughagain
     "<br>" +
     JSON.stringify(/(\w+)@gmail\.com/.exec("karthik@gmail.com")) + // Capturing
     "<br>" +
@@ -77,14 +71,13 @@ document.getElementById("demo7").innerHTML =
     "<br>" +
     /a?/.test("a") + // Zero-or-one
     "<br>" +
-    /a{3}/.test("aaa") + // Exactly-three
+    /a{7}/.test("aaa") + // Exactly-three
     "<br>" +
-    /a{2,}/.test("aaa") + // Minimum-two
+    /a{7,}/.test("aaa") + // Minimum-two
     "<br>" +
     /a{2,4}/.test("aaa") + // Range
     "<br>" +
     JSON.stringify(/a+?/.exec("aaaa")); // Lazy
-
 
 // 8. PATTERNS
 document.getElementById("demo8").innerHTML =
@@ -92,12 +85,10 @@ document.getElementById("demo8").innerHTML =
     "<br>" +
     /^[0-9]{10}$/.test("9876543210") + // 10-digits
     "<br>" +
-    /^[\w.-]+@[\w.-]+\.[a-zA-Z]{2,}$/.test("test@gmail.com")
-    // ^ Start, [\w.-]+ Username, @ Symbol, [\w.-]+ Domain, \. Dot, [a-zA-Z]{2,} Extension, $ End
-    // + // Email
-"<br>" +
-/^(?=.*[A-Z])(?=.*\d).{8,}$/.test("Hello123"); // Password
-
+    /^[\w.-]+@[\w.-]+\.[a-zA-Z]{2,}$/.test("test@gmail.com");
+// ^ Start, [\w.-]+ Username, @ Symbol, [\w.-]+ Domain, \. Dot, [a-zA-Z]{2,} Extension, $ End
+// + // Email
+"<br>" + /^(?=.*[A-Z])(?=.*\d).{8,}$/.test("Hello123"); // Password
 
 // 9. REGEXP OBJECT
 let obj = new RegExp("hello", "gi"); // Constructor
@@ -106,7 +97,6 @@ document.getElementById("demo9").innerHTML =
     obj.source + // Pattern
     "<br>" +
     obj.flags; // Flags
-
 
 // 10. REGEXP METHODS
 document.getElementById("demo10").innerHTML =
@@ -122,12 +112,11 @@ document.getElementById("demo10").innerHTML =
     "<br>" +
     "hello".search(/ell/) + // Index
     "<br>" +
-    "cat cat".replace(/cat/g, "dog") + // Replace
+    "cat cat".replace(/^cat/g, "dog") + // Replace
     "<br>" +
     "cat cat".replaceAll("cat", "dog") + // Replace-all
     "<br>" +
     JSON.stringify("one,two,three".split(/,/)); //Split
-
 
 // 11. DATA TYPES
 
@@ -183,7 +172,7 @@ let localPrice1 = price.toLocaleString("en-US"); // US-format
 
 // Coercion
 let a = 10 + "20"; // Concatenation
-let b = "10" - 5; // Subtraction
+let b = "10" - 5; // Subtraction //checkthisagain
 
 // Type-conversion
 let num = Number("123"); // Number
@@ -203,112 +192,152 @@ let student = {
 
 let { studentName, studentAge } = student; // Extraction
 
-
 // Display
 document.getElementById("demo11").innerHTML =
-    "String: " + name +
+    "String: " +
+    name +
     "<br>" +
-    "Number: " + age +
+    "Number: " +
+    age +
     "<br>" +
-    "Boolean: " + isStudent +
+    "Boolean: " +
+    isStudent +
     "<br>" +
-    "Undefined: " + x +
+    "Undefined: " +
+    x +
     "<br>" +
-    "Null: " + empty +
+    "Null: " +
+    empty +
     "<br>" +
-    "Symbol: " + id.toString() +
+    "Symbol: " +
+    id.toString() +
     "<br>" +
-
-    "Object: " + JSON.stringify(person) +
+    "Object: " +
+    JSON.stringify(person) +
     "<br>" +
-    "Array: " + fruits +
+    "Array: " +
+    fruits +
     "<br>" +
-    "Date: " + today +
+    "Date: " +
+    today +
     "<br>" +
-    "Map: " + map.get("name") +
+    "Map: " +
+    map.get("name") +
     "<br>" +
     "Set: " + [...set] +
     "<br>" +
-    "typeof name: " + type1 +
+    "typeof name: " +
+    type1 +
     "<br>" +
-    "typeof age: " + type2 +
+    "typeof age: " +
+    type2 +
     "<br>" +
-    "typeof boolean: " + type3 +
+    "typeof boolean: " +
+    type3 +
     "<br>" +
-    "typeof undefined: " + type4 +
+    "typeof undefined: " +
+    type4 +
     "<br>" +
-    "typeof null: " + type5 +
+    "typeof null: " +
+    type5 +
     "<br>" +
-    "typeof object: " + type6 +
+    "typeof object: " +
+    type6 +
     "<br>" +
-    "typeof array: " + type7 +
+    "typeof array: " +
+    type7 +
     "<br>" +
-
-    "typeof Symbol: " + type9 +
+    "typeof Symbol: " +
+    type9 +
     "<br>" +
-    "Array.isArray: " + isArray +
+    "Array.isArray: " +
+    isArray +
     "<br>" +
-    "Undefined value: " + value +
+    "Undefined value: " +
+    value +
     "<br>" +
-    "NaN: " + result +
+    "NaN: " +
+    result +
     "<br>" +
-    "Number.isNaN: " + checkNaN +
+    "Number.isNaN: " +
+    checkNaN +
     "<br>" +
-    "toString: " + stringValue +
+    "toString: " +
+    stringValue +
     "<br>" +
-    "toLocaleString (India): " + localPrice +
+    "toLocaleString (India): " +
+    localPrice +
     "<br>" +
-    "toLocaleString (US): " + localPrice1 +
+    "toLocaleString (US): " +
+    localPrice1 +
     "<br>" +
-    "Type Coercion (+): " + a +
+    "Type Coercion (+): " +
+    a +
     "<br>" +
-    "Type Coercion (-): " + b +
+    "Type Coercion (-): " +
+    b +
     "<br>" +
-    "Number: " + num +
+    "Number: " +
+    num +
     "<br>" +
-    "String: " + str +
+    "String: " +
+    str +
     "<br>" +
-    "parseInt: " + int +
+    "parseInt: " +
+    int +
     "<br>" +
-    "parseFloat: " + float +
+    "parseFloat: " +
+    float +
     "<br>" +
-    "Array Destructuring: " + first + ", " + second + ", " + third +
+    "Array Destructuring: " +
+    first +
+    ", " +
+    second +
+    ", " +
+    third +
     "<br>" +
-    "Object Destructuring: " + studentName + ", " + studentAge;
-
+    "Object Destructuring: " +
+    studentName +
+    ", " +
+    studentAge;
 
 // 12. MOUSE EVENTS
 
-document.getElementById("click").addEventListener("click", function() { // Click
+document.getElementById("click").addEventListener("click", function() {
+    // Click
     document.getElementById("mouse").innerHTML = "Clicked!";
 });
 
-document.getElementById("double").addEventListener("dblclick", function() { // Double-click
+document.getElementById("double").addEventListener("dblclick", function() {
+    // Double-click
     document.getElementById("mouse").innerHTML = "Double Clicked!";
 });
 
-document.getElementById("mouse").addEventListener("mouseover", function() { // Mouse-enter
+document.getElementById("mouse").addEventListener("mouseover", function() {
+    // Mouse-enter
     this.style.color = "red"; // Red
 });
 
-document.getElementById("mouse").addEventListener("mouseout", function() { // Mouse-leave
+document.getElementById("mouse").addEventListener("mouseout", function() {
+    // Mouse-leave
     this.style.color = "black"; // Black
 });
 
-
 // 13. KEYBOARD EVENTS
 
-document.getElementById("keyboard").addEventListener("keydown", function(event) { // Key-press
-    document.getElementById("key").innerHTML = "Key: " + event.key; // Key-value
-});
-
+document
+    .getElementById("keyboard")
+    .addEventListener("keydown", function(event) {
+        // Key-press
+        document.getElementById("key").innerHTML = "Key: " + event.key; // Key-value
+    });
 
 // 14. LOAD EVENT
 
-window.addEventListener("load", function() { // Page-load
+window.addEventListener("load", function() {
+    // Page-load
     document.getElementById("load").innerHTML = "Page Loaded!";
 });
-
 
 // // 15. EVENT LISTENER AND EVENT OBJECT
 
@@ -317,7 +346,6 @@ window.addEventListener("load", function() { // Page-load
 //         "Type: " + event.type + // Event-name
 //         ", Target: " + event.target.tagName; // Element-name
 // });
-
 
 // // 16. BUBBLING AND CAPTURING
 
@@ -341,7 +369,6 @@ window.addEventListener("load", function() { // Page-load
 //     document.getElementById("propagation").innerHTML += "Parent Bubbling<br>";
 // });
 
-
 // 17. PREVENTDEFAULT()
 
 document.getElementById("link").addEventListener("click", function(event) {
@@ -349,5 +376,52 @@ document.getElementById("link").addEventListener("click", function(event) {
     document.getElementById("link").innerHTML = "Navigation Prevented!";
 });
 
+document.getElementById("webapi").innerHTML =
+    "Browser inner window width: " +
+    window.innerWidth +
+    "px<br>" +
+    "Browser inner window height: " +
+    window.innerHeight +
+    "px";
 
-document.getElementById("webapi").innerHTML = "Browser inner window width: " + window.innerWidth + "px<br>" + "Browser inner window height: " + window.innerHeight + "px";
+//premitive
+//check html dom
+//check 15 16
+// map support duplicate value?
+//map , object main differ (3)
+//check this again and nested array default
+//spread operator
+//scope
+// Object
+
+// Primitive data types store a single value.They are immutable(cannot be changed directly).
+// Non - primitive types store collections or more complex data.
+// Examples: String, Number, Boolean
+// Examples: Object, Array, MapYes. 
+
+// Map allows duplicate values but does NOT allow duplicate keys.
+
+// Global = Everywhere.
+// Function(or) Local = Inside function.
+// Block = Inside {}.
+
+// let a = [10, 20, 30];
+
+// let b = [...a];
+
+// console.log(b); // [10, 20, 30]
+
+// let arr = [
+//     [10, 20],
+//     [30, 40]
+// ];
+
+// console.log(arr[0]); // [10, 20]
+// console.log(arr[0][1]); // 20
+// console.log(arr[1][0]); // 30
+
+// JavaScript: Map vs Object(3 Major Differences)
+// Map                                                             Object
+// 1. Keys can be any data type                                    Keys are String or Symbol
+// 2. Uses.size                                                    Uses Object.keys().length
+// 3. Directly iterable using for...of                             Not directly iterable using for...of

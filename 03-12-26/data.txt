@@ -1,0 +1,3 @@
+Hello Karthik!
+Welcome to JavaScript Fetch API.
+Learning async and await.

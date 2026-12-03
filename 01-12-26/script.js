@@ -202,6 +202,6 @@ document.getElementById("demo33").innerHTML = "Map: " + mulpti;
 // go through this for each vs map
 
 
-// map return array foreach wont return
+// map return array //foreach wont return
 
 // document.getElementById("date5").innerHTML = today.toLocaleDateString("en-IN");
