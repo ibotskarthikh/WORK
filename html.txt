@@ -282,3 +282,167 @@ ID: .\Ibots
 Pass: Ibot@2026
 IP Address: 192.168.10.63
 
+
+
+
+
+
+All important Temporal API terms with simple one-word or short definitions.
+
+1. Temporal objects
+
+| Term                      | Definition          |
+| ------------------------- | ------------------- |
+| `Temporal`                | Date-time namespace |
+| `Temporal.Now`            | Current date-time   |
+| `Temporal.Duration`       | Time-length         |
+| `Temporal.Instant`        | Exact timestamp     |
+| `Temporal.PlainDate`      | Calendar date       |
+| `Temporal.PlainTime`      | Clock time          |
+| `Temporal.PlainDateTime`  | Date-time           |
+| `Temporal.PlainYearMonth` | Year-month          |
+| `Temporal.PlainMonthDay`  | Month-day           |
+| `Temporal.ZonedDateTime`  | Time-zoned date     |
+
+## **2. Duration symbols**
+
+| Symbol         | Definition     |
+| -------------- | -------------- |
+| `P`            | Period         |
+| `Y`            | Year           |
+| `M` (before T) | Month          |
+| `W`            | Week           |
+| `D`            | Day            |
+| `T`            | Time separator |
+| `H`            | Hour           |
+| `M` (after T)  | Minute         |
+| `S`            | Second         |
+
+## **3. Time precision**
+
+| Term        | Definition        |
+| ----------- | ----------------- |
+| Millisecond | Thousandth-second |
+| Microsecond | Millionth-second  |
+| Nanosecond  | Billionth-second  |
+| `MS`        | Milliseconds      |
+| `US`        | Microseconds      |
+| `NS`        | Nanoseconds       |
+
+## **4. Date properties**
+
+| Property       | Definition       |
+| -------------- | ---------------- |
+| `year`         | Year number      |
+| `month`        | Month number     |
+| `monthCode`    | Month identifier |
+| `day`          | Day number       |
+| `dayOfWeek`    | Weekday number   |
+| `dayOfYear`    | Year-day number  |
+| `daysInMonth`  | Monthly days     |
+| `daysInYear`   | Yearly days      |
+| `monthsInYear` | Yearly months    |
+| `inLeapYear`   | Leap-year status |
+
+## **5. Time properties**
+
+| Property      | Definition        |
+| ------------- | ----------------- |
+| `hour`        | Hour number       |
+| `minute`      | Minute number     |
+| `second`      | Second number     |
+| `millisecond` | Millisecond value |
+| `microsecond` | Microsecond value |
+| `nanosecond`  | Nanosecond value  |
+
+## **6. Duration properties**
+
+| Property       | Definition            |
+| -------------- | --------------------- |
+| `years`        | Years quantity        |
+| `months`       | Months quantity       |
+| `weeks`        | Weeks quantity        |
+| `days`         | Days quantity         |
+| `hours`        | Hours quantity        |
+| `minutes`      | Minutes quantity      |
+| `seconds`      | Seconds quantity      |
+| `milliseconds` | Milliseconds quantity |
+| `microseconds` | Microseconds quantity |
+| `nanoseconds`  | Nanoseconds quantity  |
+| `sign`         | Duration direction    |
+| `blank`        | Zero-duration status  |
+
+## **7. Time-zone properties**
+
+| Property            | Definition         |
+| ------------------- | ------------------ |
+| `timeZoneId`        | Zone identifier    |
+| `offset`            | UTC difference     |
+| `epochMilliseconds` | Epoch milliseconds |
+| `epochMicroseconds` | Epoch microseconds |
+| `epochNanoseconds`  | Epoch nanoseconds  |
+
+## **8. Temporal methods**
+
+| Method              | Definition           |
+| ------------------- | -------------------- |
+| `from()`            | Creation             |
+| `compare()`         | Comparison           |
+| `add()`             | Addition             |
+| `subtract()`        | Subtraction          |
+| `until()`           | Forward difference   |
+| `since()`           | Backward difference  |
+| `with()`            | Modification         |
+| `equals()`          | Equality check       |
+| `round()`           | Rounding             |
+| `total()`           | Total conversion     |
+| `abs()`             | Absolute value       |
+| `negated()`         | Sign reversal        |
+| `toString()`        | String conversion    |
+| `toJSON()`          | JSON conversion      |
+| `toLocaleString()`  | Local formatting     |
+| `toPlainDate()`     | Date extraction      |
+| `toPlainTime()`     | Time extraction      |
+| `toPlainDateTime()` | Date-time conversion |
+| `toInstant()`       | Instant conversion   |
+| `withTimeZone()`    | Zone conversion      |
+
+## **9. Temporal.Now methods**
+
+| Method               | Definition        |
+| -------------------- | ----------------- |
+| `instant()`          | Current instant   |
+| `plainDateISO()`     | Current date      |
+| `plainTimeISO()`     | Current time      |
+| `plainDateTimeISO()` | Current date-time |
+| `zonedDateTimeISO()` | Zoned date-time   |
+| `timeZoneId()`       | Current zone      |
+
+## **10. General date-time terminology**
+
+| Term       | Definition               |
+| ---------- | ------------------------ |
+| ISO 8601   | Date-time standard       |
+| UTC        | Universal time           |
+| GMT        | Greenwich time           |
+| Epoch      | Starting timestamp       |
+| Timestamp  | Time representation      |
+| Timezone   | Regional time            |
+| Calendar   | Date system              |
+| Leap year  | 366-day year             |
+| Immutable  | Unchangeable object      |
+| Mutable    | Changeable object        |
+| Duration   | Time difference          |
+| Arithmetic | Mathematical calculation |
+| Conversion | Format transformation    |
+| Formatting | Display arrangement      |
+| Comparison | Value checking           |
+| Precision  | Measurement accuracy     |
+| Offset     | Time difference          |
+| Locale     | Regional settings        |
+| Nanosecond | Tiny time unit           |
+
+
+
+JS Temporal
+JS Function Advanced
